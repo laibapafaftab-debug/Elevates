@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laiba Aftab | Web Developer &amp; AI Automation, AuraStudio.Pro</title>
+<meta name="description" content="Laiba Aftab, founder of AuraStudio.Pro, builds responsive websites, AI lead-capture systems and n8n automation for founders and small businesses.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;1,500&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#FAF6F1;--card:#fff;--ink:#241812;--mute:#6B5B50;--acc:#D9531E;--line:#E6DCD2;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1C130E;--card:#261A13;--ink:#F4EBE2;--mute:#BCA999;--acc:#FF7A3D;--line:#3A2A20;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.15;margin:0 0 .5em}
+a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}section{padding:72px 0}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font:500 22px Fraunces,Georgia,serif;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}nav a{text-decoration:none}nav a:hover{color:var(--acc)}
+#m{display:none;background:none;border:1px solid var(--line);color:inherit;padding:7px 14px;border-radius:8px;font:inherit}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:12px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.o{background:none;border:1.5px solid var(--ink);color:var(--ink);margin-left:8px}
+.hero{padding:90px 0 70px}.eyebrow{color:var(--acc);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(38px,6vw,68px);max-width:15ch}.hero p{max-width:56ch;color:var(--mute);margin:0 0 28px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:3px 14px;font-size:14px;color:var(--mute)}
+h2{font-size:clamp(28px,4vw,42px)}.sub{color:var(--mute);margin:0 0 32px;max-width:60ch}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.c img{width:100%;height:170px;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line)}
+.c .ph{height:170px;display:grid;place-items:center;background:var(--line);color:var(--mute);font-size:14px}
+.c div.b{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}.c h3{font-size:21px;margin:0}.c p{margin:0;color:var(--mute);font-size:15px}
+.lab{font-size:12px;font-weight:600;color:var(--acc);text-transform:uppercase;letter-spacing:.05em}
+.links{margin-top:auto;display:flex;gap:14px;flex-wrap:wrap;font-weight:600;font-size:15px}.links a{color:var(--acc)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;padding:0;margin:22px 0;counter-reset:s}
+.flow li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;counter-increment:s}
+.flow li::before{content:counter(s);display:block;color:var(--acc);font:500 26px Fraunces,serif}
+.pr{position:relative}.pr .pop{position:absolute;top:-11px;right:16px;background:var(--acc);color:#fff;font-size:12px;font-weight:600;padding:3px 12px;border-radius:999px}
+.pr .p{font:500 38px Fraunces,serif}.pr small{color:var(--mute)}.pr ul{padding-left:18px;margin:12px 0;color:var(--mute);font-size:15px}
+.q{background:var(--card);border-left:4px solid var(--acc);border-radius:8px;padding:22px;margin:0}
+.q p{margin:0 0 14px;font-size:16px}.q cite{font-style:normal;font-weight:600}.q span{display:block;color:var(--mute);font-size:14px}
+.ab{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}.ab>img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:18px 0}.sk b{display:block;font-size:14px}.sk span{color:var(--mute);font-size:14px}
+.cert{width:210px;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);cursor:pointer;text-align:left;color:inherit;font:inherit}
+.cert img{width:100%;display:block}.cert span{display:block;padding:10px;font-size:13px;color:var(--mute)}
+dialog{max-width:min(92vw,900px);border:0;border-radius:12px;padding:12px;background:var(--card);color:var(--ink)}dialog img{width:100%;display:block}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:44px}form{display:grid;gap:14px}label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select,textarea{font:inherit;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:100%}
+#ok{display:none;padding:12px 14px;border-radius:8px;background:var(--card);border:1px solid var(--acc)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;background:#1FAF5A;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;text-decoration:none;z-index:9}
+@media(max-width:860px){#m{display:block}nav{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a{display:block;padding:11px 0}
+.g,.flow,.ab,.ct{grid-template-columns:1fr}.ab>img{max-width:340px}section{padding:52px 0}.hero{padding:56px 0 40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w bar"><a class="logo" href="#top">Laiba Aftab.</a>
+<button id="m" aria-expanded="false" aria-controls="nv">Menu</button>
+<nav id="nv" aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#case">Case study</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
+<main id="top">
+<div class="hero"><div class="w"><div class="eyebrow">AuraStudio.Pro · Punjab, Pakistan</div>
+<h1>Websites and AI automation that capture every lead.</h1>
+<p>I’m the founder of AuraStudio.Pro. I build AI lead-capture systems and automation workflows for non-technical founders and small businesses, plus responsive websites.</p>
+<a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Start a project</a>
+<ul class="tags"><li>Next.js</li><li>Python</li><li>n8n</li><li>Framer</li><li>Chatbots</li><li>Automation</li></ul></div></div>
+
+<section id="work"><div class="w"><h2>Selected work</h2><p class="sub">Live projects you can open and try yourself.</p>
+<div class="g">
+<article class="c"><img src="images/chatbot.jpg" alt="AI lead capture chatbot demo with a Property Assistant chat window"><div class="b"><h3>AI lead capture chatbot</h3><p>A 24/7 assistant for real estate and clinic websites that answers questions and collects leads automatically. Includes both demos.</p><p>HTML · CSS · JavaScript</p><div class="links"><a href="https://laibapafaftab-debug.github.io/chatbotdemo.html/" target="_blank" rel="noopener">View live ↗</a></div></div></article>
+<article class="c"><div class="ph">Dashboard screenshot: add images/dashboard.jpg</div><div class="b"><span class="lab">Demo project, sample data</span><h3>Lead Dashboard</h3><p>A dashboard for a real estate agency that shows every enquiry, how urgent it is, and whether it has been answered. Includes a demo of how a lead comes in.</p><p>HTML · CSS · JavaScript · n8n-ready</p><div class="links"><a href="https://laibapafaftab-debug.github.io/-lead-dashboard/index.html" target="_blank" rel="noopener">View dashboard ↗</a><a href="https://laibapafaftab-debug.github.io/-lead-dashboard/demo.html" target="_blank" rel="noopener">How a lead comes in ↗</a></div></div></article>
+<article class="c"><img src="images/coffee.jpg" alt="Coffee Heaven cafe website homepage"><div class="b"><h3>Coffee Heaven</h3><p>Premium coffee and bakery site with a filterable menu, story and reviews.</p><p>HTML · CSS · JavaScript</p><div class="links"><a href="https://laibapafaftab-debug.github.io/Coffee-Heaven-Website/" target="_blank" rel="noopener">View live ↗</a></div></div></article>
+<article class="c"><img src="images/focal.jpg" alt="Focal landing page with a focus timer"><div class="b"><h3>Focal</h3><p>Responsive landing page for a focus timer and deep-work tracker (concept project).</p><p>Landing page · Responsive</p><div class="links"><a href="https://laibapafaftab-debug.github.io/Web-Development-Responsive-Landing-Page/" target="_blank" rel="noopener">View live ↗</a></div></div></article>
+<article class="c"><img src="images/aurastudio.jpg" alt="AuraStudio website with the headline Never lose a lead to a slow reply again"><div class="b"><h3>AuraStudio</h3><p>My agency site for AI lead capture and follow-up automation, with services, process, FAQ and a contact form.</p><p>Website · n8n · Python · AI</p><div class="links"><a href="https://laibapafaftab-debug.github.io/aurastudio-website/" target="_blank" rel="noopener">View live ↗</a></div></div></article>
+<article class="c"><div class="ph">Noor Furnishings</div><div class="b"><h3>Noor Furnishings</h3><p>Furniture and fabric brand website with category pages, made-to-measure process and enquiry form.</p><p>Website · Responsive</p><div class="links"><span style="color:var(--mute)">Coming soon</span></div></div></article>
+</div></div></section>
+
+<section id="case" style="background:var(--card)"><div class="w"><span class="lab">Demo project</span><h2>How a lead pipeline gets built</h2>
+<p class="sub"><b>Challenge:</b> Enquiries arrived from different places and were easy to lose. Replies were slow and follow-up was manual.</p>
+<ol class="flow"><li>Lead submits the web form</li><li>An n8n workflow triggers instantly</li><li>An AI agent checks buyer intent, budget and timeline</li><li>Qualified leads go straight to the agent’s phone and CRM</li></ol>
+<p><b>Outcome:</b> Every lead lands in one organised place and gets an instant reply. Reply time in the demo: from hours to about 60 seconds.</p>
+<p>See it in action: <a href="https://laibapafaftab-debug.github.io/-lead-dashboard/" target="_blank" rel="noopener" style="color:var(--acc)">how a lead comes in and what the agency sees ↗</a></p></div></section>
+
+<section id="services"><div class="w"><h2>What I do</h2><div class="g" style="margin-top:24px">
+<div class="c"><div class="b"><h3>Websites</h3><p>Fast, modern sites in Next.js or Framer, built to turn visitors into enquiries.</p></div></div>
+<div class="c"><div class="b"><h3>AI automation</h3><p>n8n and Python workflows that handle lead capture, instant replies and repetitive tasks.</p></div></div>
+<div class="c"><div class="b"><h3>Chatbots</h3><p>WhatsApp and Instagram bots that answer common questions day and night.</p></div></div></div>
+<p class="sub" style="margin-top:20px">Also offered: SEO, digital marketing, video marketing.</p></div></section>
+
+<section id="process" style="background:var(--card)"><div class="w"><h2>How it works</h2>
+<ol class="flow" style="margin-top:24px"><li><b>Discovery call</b><br>We talk through your business, customers and what the site needs to do. 20 to 30 minutes, by call or WhatsApp.</li><li><b>Design draft</b><br>You see a visual layout of the homepage before any code is written.</li><li><b>Build and review</b><br>The full site is built and tested on mobile, tablet and desktop. You review it and request changes.</li><li><b>Launch and support</b><br>Your site goes live on your domain, with a short walkthrough and support for edits afterward.</li></ol></div></section>
+
+<section id="pricing"><div class="w"><h2>Packages</h2><p class="sub">Every project is quoted up front. These are starting points. Typical turnaround is 10 to 21 days. PKR, USD and GBP are accepted.</p>
+<div class="g">
+<div class="c pr"><div class="b"><h3>Starter</h3><small>Single-page site</small><div class="p">$150</div><small>about PKR 42,000</small><ul><li>Single-page website</li><li>Mobile responsive</li><li>Contact form</li><li>1 round of revisions</li></ul><a class="btn" href="#contact">Get a quote</a></div></div>
+<div class="c pr"><span class="pop">Most popular</span><div class="b"><h3>Business</h3><small>Site + automation</small><div class="p">$350</div><small>about PKR 98,000</small><ul><li>Up to 5 pages</li><li>Lead-capture form connected to an n8n workflow</li><li>Instant automatic reply to every enquiry</li><li>WhatsApp link</li><li>Basic SEO setup</li><li>Tested on mobile, tablet and desktop</li><li>2 rounds of revisions</li></ul><a class="btn" href="#contact">Get a quote</a></div></div>
+<div class="c pr"><div class="b"><h3>E-commerce</h3><small>Online store</small><div class="p">from $600</div><small>about PKR 168,000, scoped after a call</small><ul><li>Full online store</li><li>Product and checkout setup</li><li>Local and international payments</li><li>Launch support</li></ul><a class="btn" href="#contact">Get a quote</a></div></div>
+</div></div></section>
+
+<section id="reviews" style="background:var(--card)"><div class="w"><h2>Feedback from my network</h2><p class="sub">Recommendations and messages from my LinkedIn network.</p>
+<div class="g">
+<blockquote class="q"><p>“I’ve seen Laiba’s progress over time and what stands out most is her genuine drive to learn and improve. She stays consistent with her work, takes feedback well, and isn’t afraid to jump into new technical challenges. Definitely someone who puts in the actual effort to get better every day.”</p><cite>Khurram Sohail</cite><span>Laiba’s mentor · LinkedIn recommendation</span></blockquote>
+<blockquote class="q"><p>“I highly recommend Laiba for her expertise in AI and autonomous projects, where she effectively utilizes various tools and technologies. She also possesses strong experience in web development, demonstrating excellent technical skills and a commitment to delivering high-quality solutions.”</p><cite>Ahmad Khan</cite><span>SSE at CodingCops · LinkedIn recommendation</span></blockquote>
+<blockquote class="q"><div class="lab" style="margin-bottom:8px">LinkedIn message</div><p>“I checked it out — really nice work. I like how clear the site is about what you offer and how you connect the technical work back to actual business results. The process and pricing sections are especially easy to understand. The whole thing feels professional without being overly complicated. Nice job!”</p><cite>Danielle Wilcott</cite><span>LinkedIn connection</span></blockquote></div>
+<p style="margin-top:18px"><a href="https://www.linkedin.com/in/laiba-aftab-web/" target="_blank" rel="noopener" style="color:var(--acc)">See more on LinkedIn ↗</a></p></div></section>
+
+<section id="about"><div class="w ab"><img src="images/poster.jpg" alt="Laiba Aftab, web developer and AI automation builder">
+<div><h2>About me</h2><p><b>Web Developer | AI Automation | Building lead-capture systems and modern web apps.</b></p>
+<p>I’m the founder of AuraStudio.Pro, where I build AI lead-capture systems and automation workflows for non-technical founders and small businesses. I also build responsive websites.</p>
+<div class="sk"><div><b>Front-end</b><span>HTML5, CSS3, JavaScript, Next.js, responsive and accessible UI</span></div><div><b>Python and backend</b><span>Python, FastAPI, SQLite</span></div><div><b>AI and automation</b><span>Gemini API, prompt engineering, n8n workflows</span></div><div><b>Marketing</b><span>SEO, social media content, video marketing</span></div><div><b>Tools</b><span>Git, GitHub, VS Code</span></div></div>
+<h3>Experience</h3><p><b>Founder, AuraStudio.Pro</b> · Present<br><b>Front-End Web Development Intern, Inovegen Digital Solutions</b> · Sep 10 to Oct 10, 2026 · Remote<br><span style="color:var(--mute)">Completed a task-based internship covering responsive design, JavaScript interactivity, form validation and accessibility.</span></p>
+<button class="cert" id="cb"><img src="images/certificate.jpg" alt="Inovegen internship certificate of completion"><span>Front-End Web Development, Inovegen Digital Solutions, 2026 (click to enlarge)</span></button>
+<h3 style="margin-top:22px">Education</h3><p>BS Computer Science, AIOU (in progress)</p></div></div></section>
+<dialog id="dg"><img src="images/certificate.jpg" alt="Inovegen internship certificate, enlarged"><form method="dialog" style="margin-top:10px"><button class="btn">Close</button></form></dialog>
+
+<section id="contact" style="background:var(--card)"><div class="w ct"><div><h2>Let’s build yours.</h2><p class="sub">Need a website or want to automate a task? Tell me what you have in mind.</p>
+<p><a class="btn" href="https://wa.me/923248957840?text=Hi%20Laiba%2C%20I%27m%20interested%20in%20discussing%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn o" href="https://www.fiverr.com/s/1qr5Ra9" target="_blank" rel="noopener">Order on Fiverr</a></p>
+<p>Email: <a href="mailto:laibapafaftab@gmail.com">laibapafaftab@gmail.com</a><br><a href="https://www.linkedin.com/in/laiba-aftab-web/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/laibapafaftab-debug" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/thelaibaaftab/" target="_blank" rel="noopener">Instagram</a></p></div>
+<form id="f"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Package<select name="package"><option>Not sure yet</option><option>Starter</option><option>Business</option><option>E-commerce</option></select></label>
+<label>Message<textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit">Send message</button><div id="ok" role="status"></div></form></div></section>
+</main>
+<footer><div class="w">© 2026 Laiba Aftab · AuraStudio.Pro</div></footer>
+<a class="wa" href="https://wa.me/923248957840?text=Hi%20Laiba%2C%20I%27m%20interested%20in%20discussing%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
+<script>
+// Paste your n8n Production URL here, e.g. "https://your-domain.ngrok-free.dev/webhook/portfolio-lead". Leave empty to open an email draft instead.
+var WEBHOOK_URL="";
+var m=document.getElementById('m'),n=document.getElementById('nv');
+m.onclick=function(){var o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)};
+n.onclick=function(e){if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded',false)}};
+document.getElementById('cb').onclick=function(){document.getElementById('dg').showModal()};
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var f=this,d=Object.fromEntries(new FormData(f)),ok=document.getElementById('ok');
+function done(t){ok.textContent=t;ok.style.display='block';f.reset()}
+if(!WEBHOOK_URL){location.href='mailto:laibapafaftab@gmail.com?subject='+encodeURIComponent('Project enquiry: '+d.package)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+' ('+d.email+')');done('Opening your email app. You can also message me on WhatsApp.');return}
+fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','ngrok-skip-browser-warning':'1'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;done('Thanks, your message was sent. I will reply within one working day.')}).catch(function(){ok.textContent='Sorry, that did not send. Please email me or use WhatsApp.';ok.style.display='block'})};
+</script>
+</body>
+</html>
