@@ -112,6 +112,7 @@ footer{padding:56px 0 90px}.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 
 <div class="c"><div class="b"><h3>Websites</h3><p>Fast, modern sites in Next.js or Framer, built to turn visitors into enquiries.</p></div></div>
 <div class="c"><div class="b"><h3>AI automation</h3><p>n8n and Python workflows that handle lead capture, instant replies and repetitive tasks.</p></div></div>
 <div class="c"><div class="b"><h3>Chatbots</h3><p>WhatsApp and Instagram bots that answer common questions day and night.</p></div></div>
+<div class="c"><div class="b"><h3>E-commerce setup</h3><p>Online stores with clear product pages, a working checkout, and local and international payments.</p></div></div>
 <div class="c"><div class="b"><h3>Speed &amp; performance</h3><p>Auditing and fixing slow load times, broken mobile layouts and technical issues that cost you visitors.</p></div></div>
 <div class="c"><div class="b"><h3>Python automation</h3><p>Scripts, tools and small apps that take repetitive work off your plate, built around how your business runs.</p></div></div></div>
 <p class="sub" style="margin-top:20px">Also offered: SEO, digital marketing, video marketing.</p></div></section>
@@ -165,8 +166,8 @@ footer{padding:56px 0 90px}.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 
 <a class="up" href="#top" aria-label="Back to top">↑</a>
 <a class="wa" href="https://wa.me/923248957840?text=Hi%20Laiba%2C%20I%27m%20interested%20in%20discussing%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
 <script>
-// Paste your n8n Production URL here, e.g. "https://your-domain.ngrok-free.dev/webhook/portfolio-lead". Leave empty to open an email draft instead.
-var WEBHOOK_URL="";
+// Form messages go to Formspree. Leave empty to open an email draft instead.
+var WEBHOOK_URL="https://formspree.io/f/xnpadpav";
 var m=document.getElementById('m'),n=document.getElementById('nv');
 m.onclick=function(){var o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)};
 n.onclick=function(e){if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded',false)}};
@@ -174,7 +175,7 @@ document.getElementById('cb').onclick=function(){document.getElementById('dg').s
 document.getElementById('f').onsubmit=function(e){e.preventDefault();var f=this,d=Object.fromEntries(new FormData(f)),ok=document.getElementById('ok');
 function done(t){ok.textContent=t;ok.style.display='block';f.reset()}
 if(!WEBHOOK_URL){location.href='mailto:laibapafaftab@gmail.com?subject='+encodeURIComponent('Project enquiry: '+d.package)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+' ('+d.email+')');done('Opening your email app. You can also message me on WhatsApp.');return}
-fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','ngrok-skip-browser-warning':'1'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;done('Thanks, your message was sent. I will reply within one working day.')}).catch(function(){ok.textContent='Sorry, that did not send. Please email me or use WhatsApp.';ok.style.display='block'})};
+fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;done('Thanks, your message was sent. I will reply within one working day.')}).catch(function(){ok.textContent='Sorry, that did not send. Please email me or use WhatsApp.';ok.style.display='block'})};
 </script>
 <canvas id="dots" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none"></canvas>
 <script>
