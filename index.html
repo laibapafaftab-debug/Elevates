@@ -25,6 +25,8 @@ nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}n
 .btn.o{background:none;border:1.5px solid var(--ink);color:var(--ink);margin-left:8px}
 .hero{padding:90px 0 70px}.eyebrow{color:var(--acc);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
 .hero h1{font-size:clamp(38px,6vw,68px);max-width:15ch}.hero p{max-width:56ch;color:var(--mute);margin:0 0 28px}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hg h1{font-size:clamp(36px,4.8vw,60px)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
 .tags li{border:1px solid var(--line);border-radius:999px;padding:3px 14px;font-size:14px;color:var(--mute)}
 h2{font-size:clamp(28px,4vw,42px)}.sub{color:var(--mute);margin:0 0 32px;max-width:60ch}
@@ -38,6 +40,11 @@ h2{font-size:clamp(28px,4vw,42px)}.sub{color:var(--mute);margin:0 0 32px;max-wid
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;padding:0;margin:22px 0;counter-reset:s}
 .flow li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;counter-increment:s}
 .flow li::before{content:counter(s);display:block;color:var(--acc);font:500 26px Fraunces,serif}
+.flow.two{grid-template-columns:1fr 1fr;margin:0}
+.fig{margin:0}.fig img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);background:var(--line)}
+.fig figcaption{font-size:12px;color:var(--mute);margin-top:6px}
+.fig.wide{margin:22px 0}.fig.wide img{aspect-ratio:16/7;object-fit:cover;max-height:340px}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:center;margin-top:24px}
 .pr{position:relative}.pr .pop{position:absolute;top:-11px;right:16px;background:var(--acc);color:#fff;font-size:12px;font-weight:600;padding:3px 12px;border-radius:999px}
 .pr .p{font:500 38px Fraunces,serif}.pr small{color:var(--mute)}.pr ul{padding-left:18px;margin:12px 0;color:var(--mute);font-size:15px}
 .q{background:var(--card);border-left:4px solid var(--acc);border-radius:8px;padding:22px;margin:0}
@@ -55,7 +62,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-si
 .wa{position:fixed;right:18px;bottom:18px;background:#1FAF5A;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;text-decoration:none;z-index:9}
 @media(max-width:860px){#m{display:block}nav{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line)}
 nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a{display:block;padding:11px 0}
-.g,.flow,.ab,.ct{grid-template-columns:1fr}.ab>img{max-width:340px}section{padding:52px 0}.hero{padding:56px 0 40px}}
+.g,.flow,.flow.two,.ab,.ct,.hg,.split{grid-template-columns:1fr}.ab>img{max-width:340px}section{padding:52px 0}.hero{padding:56px 0 40px}
+.hg h1{font-size:clamp(36px,9vw,52px)}.fig.wide img{aspect-ratio:16/9}.flow.two{margin:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -64,11 +72,12 @@ nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a
 <button id="m" aria-expanded="false" aria-controls="nv">Menu</button>
 <nav id="nv" aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#case">Case study</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
 <main id="top">
-<div class="hero"><div class="w"><div class="eyebrow">AuraStudio.Pro · Punjab, Pakistan</div>
+<div class="hero"><div class="w hg"><div><div class="eyebrow">AuraStudio.Pro · Punjab, Pakistan</div>
 <h1>Websites and AI automation that capture every lead.</h1>
 <p>I’m the founder of AuraStudio.Pro. I build AI lead-capture systems and automation workflows for non-technical founders and small businesses, plus responsive websites.</p>
 <a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Start a project</a>
-<ul class="tags"><li>Next.js</li><li>Python</li><li>n8n</li><li>Framer</li><li>Chatbots</li><li>Automation</li></ul></div></div>
+<ul class="tags"><li>Next.js</li><li>Python</li><li>n8n</li><li>Framer</li><li>Chatbots</li><li>Automation</li></ul></div>
+<figure class="fig"><img src="images/hero-devices.webp" width="1600" height="900" alt="A laptop, tablet and phone showing simple website layouts on a dark desk (AI-generated image)." onerror="this.parentNode.style.display='none'"><figcaption>AI-generated image</figcaption></figure></div></div>
 
 <section id="work"><div class="w"><h2>Selected work</h2><p class="sub">Live projects you can open and try yourself.</p>
 <div class="g">
@@ -83,6 +92,7 @@ nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a
 
 <section id="case" style="background:var(--card)"><div class="w"><span class="lab">Demo project</span><h2>How a lead pipeline gets built</h2>
 <p class="sub"><b>Challenge:</b> Enquiries arrived from different places and were easy to lose. Replies were slow and follow-up was manual.</p>
+<figure class="fig wide"><img src="images/case-study-blocks.webp" width="1600" height="900" loading="lazy" alt="Abstract isometric blocks of different heights on a dark grid (AI-generated image)." onerror="this.parentNode.style.display='none'"><figcaption>AI-generated abstract illustration, not real data</figcaption></figure>
 <ol class="flow"><li>Lead submits the web form</li><li>An n8n workflow triggers instantly</li><li>An AI agent checks buyer intent, budget and timeline</li><li>Qualified leads go straight to the agent’s phone and CRM</li></ol>
 <p><b>Outcome:</b> Every lead lands in one organised place and gets an instant reply. Reply time in the demo: from hours to about 60 seconds.</p>
 <p>See it in action: <a href="https://laibapafaftab-debug.github.io/-lead-dashboard/" target="_blank" rel="noopener" style="color:var(--acc)">how a lead comes in and what the agency sees ↗</a></p></div></section>
@@ -94,7 +104,8 @@ nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a
 <p class="sub" style="margin-top:20px">Also offered: SEO, digital marketing, video marketing.</p></div></section>
 
 <section id="process" style="background:var(--card)"><div class="w"><h2>How it works</h2>
-<ol class="flow" style="margin-top:24px"><li><b>Discovery call</b><br>We talk through your business, customers and what the site needs to do. 20 to 30 minutes, by call or WhatsApp.</li><li><b>Design draft</b><br>You see a visual layout of the homepage before any code is written.</li><li><b>Build and review</b><br>The full site is built and tested on mobile, tablet and desktop. You review it and request changes.</li><li><b>Launch and support</b><br>Your site goes live on your domain, with a short walkthrough and support for edits afterward.</li></ol></div></section>
+<div class="split"><figure class="fig"><img src="images/process-wireframes.webp" width="1200" height="900" loading="lazy" alt="Printed website wireframe sketches on a dark wooden desk with a pencil and an orange sticky note (AI-generated image)." onerror="this.parentNode.style.display='none'"><figcaption>AI-generated image</figcaption></figure>
+<ol class="flow two"><li><b>Discovery call</b><br>We talk through your business, customers and what the site needs to do. 20 to 30 minutes, by call or WhatsApp.</li><li><b>Design draft</b><br>You see a visual layout of the homepage before any code is written.</li><li><b>Build and review</b><br>The full site is built and tested on mobile, tablet and desktop. You review it and request changes.</li><li><b>Launch and support</b><br>Your site goes live on your domain, with a short walkthrough and support for edits afterward.</li></ol></div></div></section>
 
 <section id="pricing"><div class="w"><h2>Packages</h2><p class="sub">Every project is quoted up front. These are starting points. Typical turnaround is 10 to 21 days. PKR, USD and GBP are accepted.</p>
 <div class="g">
@@ -121,7 +132,8 @@ nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a
 
 <section id="contact" style="background:var(--card)"><div class="w ct"><div><h2>Let’s build yours.</h2><p class="sub">Need a website or want to automate a task? Tell me what you have in mind.</p>
 <p><a class="btn" href="https://wa.me/923248957840?text=Hi%20Laiba%2C%20I%27m%20interested%20in%20discussing%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn o" href="https://www.fiverr.com/s/1qr5Ra9" target="_blank" rel="noopener">Order on Fiverr</a></p>
-<p>Email: <a href="mailto:laibapafaftab@gmail.com">laibapafaftab@gmail.com</a><br><a href="https://www.linkedin.com/in/laiba-aftab-web/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/laibapafaftab-debug" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/thelaibaaftab/" target="_blank" rel="noopener">Instagram</a></p></div>
+<p>Email: <a href="mailto:laibapafaftab@gmail.com">laibapafaftab@gmail.com</a><br><a href="https://www.linkedin.com/in/laiba-aftab-web/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/laibapafaftab-debug" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/thelaibaaftab/" target="_blank" rel="noopener">Instagram</a></p>
+<figure class="fig" style="max-width:340px;margin-top:22px"><img src="images/about-desk.webp" width="1000" height="1250" loading="lazy" alt="A warm desk with a laptop, phone, notebook and a mug of tea under a lamp (AI-generated image)." onerror="this.parentNode.style.display='none'"><figcaption>AI-generated image</figcaption></figure></div>
 <form id="f"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label>
 <label>Package<select name="package"><option>Not sure yet</option><option>Starter</option><option>Business</option><option>E-commerce</option></select></label>
 <label>Message<textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit">Send message</button><div id="ok" role="status"></div></form></div></section>
