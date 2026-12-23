@@ -35,6 +35,7 @@ Portfolio website for **Laiba Aftab**, founder of [AuraStudio.Pro](https://laiba
 Elevates/
 ├── index.html       # home page
 ├── projects.html    # projects page
+├── store.html       # demo project
 ├── images/          # screenshots, photos, backgrounds and certificate
 └── README.md
 ```
