@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Store (Demo) | AuraStudio.Pro</title>
+<style>
+:root{--bg:#FAF6F1;--card:#fff;--ink:#241812;--mute:#6B5B50;--acc:#C4470F;--line:#E6DCD2;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#1C130E;--card:#261A13;--ink:#F4EBE2;--mute:#BCA999;--acc:#FF7A3D;--line:#3A2A20;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding:24px 18px}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.2}
+a{color:var(--acc)}.m{color:var(--mute)}.lay{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:start}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:16px}.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.c h2{font-size:20px;margin:0}.c p{margin:0}.p{font:500 28px Georgia,serif;margin-top:auto}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:999px;padding:10px 18px;background:var(--acc);color:#fff;cursor:pointer;text-align:center;text-decoration:none}
+@media(prefers-color-scheme:dark){button,.btn{color:#1C130E}}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center}.row button{background:none;color:var(--acc);padding:2px 6px}
+aside{position:sticky;top:16px}
+@media(max-width:760px){.lay,.g{grid-template-columns:1fr}aside{position:static}}
+</style>
+</head>
+<body>
+<div class="w">
+<a href="projects.html">← Back to projects</a>
+<h1>Service Store</h1>
+<p class="m"><b>Demo project.</b> Add-on prices are sample data. There is no online payment: orders are sent on WhatsApp.</p>
+<div class="lay"><main class="g" id="list"></main>
+<aside class="c" aria-live="polite"><h2>Your cart</h2><div id="cart"></div><div class="row"><b>Total</b><b id="total"></b></div><a class="btn" id="order" target="_blank" rel="noopener">Order on WhatsApp</a></aside></div>
+</div>
+<script>
+var items=[['Starter website','Single-page, mobile responsive site with a contact form.',150],
+['Business website + automation','Up to 5 pages with lead capture and instant reply.',350],
+['E-commerce store','Online store with products and checkout.',600],
+['AI chatbot add-on','Answers common questions and collects leads. Sample price.',120],
+['Lead automation add-on','n8n workflow from form to your phone. Sample price.',90],
+['Speed and performance check','Find and fix slow pages. Sample price.',60]];
+var cart={},$=function(i){return document.getElementById(i)};
+$('list').innerHTML=items.map(function(x,i){return '<div class="c"><h2>'+x[0]+'</h2><p class="m">'+x[1]+'</p><div class="p">$'+x[2]+'</div><button data-add="'+i+'">Add to cart</button></div>'}).join('');
+function draw(){var t=0,lines=[],h='';
+for(var i in cart){var x=items[i],s=x[2]*cart[i];t+=s;lines.push(cart[i]+' x '+x[0]+' ($'+s+')');h+='<div class="row"><span>'+cart[i]+' × '+x[0]+'</span><button data-del="'+i+'" aria-label="Remove one '+x[0]+'">−</button></div>'}
+$('cart').innerHTML=h||'<p class="m">Cart is empty.</p>';$('total').textContent='$'+t;
+var o=$('order');if(t){o.href='https://wa.me/923248957840?text='+encodeURIComponent('Hi Laiba, I would like to order:\n'+lines.join('\n')+'\nTotal: $'+t);o.style.opacity=1}else{o.removeAttribute('href');o.style.opacity=.5}}
+document.addEventListener('click',function(e){var a=e.target.dataset.add,d=e.target.dataset.del;
+if(a!==undefined)cart[a]=(cart[a]||0)+1;else if(d!==undefined){if(!--cart[d])delete cart[d]}else return;draw()});
+draw();
+</script>
+</body>
+</html>
