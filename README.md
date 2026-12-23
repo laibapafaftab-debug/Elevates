@@ -22,7 +22,7 @@ Portfolio website for **Laiba Aftab**, founder of [AuraStudio.Pro](https://laiba
 | Coffee Heaven | Cafe and bakery site with a filterable menu, story and reviews |
 | Focal | Responsive landing page for a focus timer and deep-work tracker (concept) |
 | AuraStudio | My agency site for AI lead capture and follow-up automation |
-| laiba.Elavates | Home furnishing studio site for curtains, fabrics, sofas and bedding, built with Lovable |
+| laiba.elavates | Home furnishing studio site for curtains, fabrics, sofas and bedding, built with Lovable |
 
 ## Tech
 
